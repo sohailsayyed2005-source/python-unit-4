@@ -2,7 +2,7 @@
 
 filename = "student.txt"
 
-# Write mode creates the file or replaces its old contents.
+
 with open(filename, "w", encoding="utf-8") as file:
     name = input("Enter student name: ")
     roll = input("Enter roll number: ")
@@ -12,7 +12,7 @@ print("\nComplete file contents:")
 with open(filename, "r", encoding="utf-8") as file:
     print(file.read())
 
-# Append mode adds a record without deleting existing contents.
+
 with open(filename, "a", encoding="utf-8") as file:
     more_name = input("Enter another student name to append: ")
     more_roll = input("Enter roll number: ")
